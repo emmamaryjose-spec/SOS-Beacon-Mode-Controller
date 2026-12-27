@@ -94,6 +94,22 @@ An array stores the pulse and gap durations, allowing the pattern to repeat cont
 
 The project was implemented and tested on physical hardware. All four operating modes, button debouncing, mode transitions and SOS pattern restarting were verified.
 
+
+## Hardware Implementation
+
+### Complete Setup
+
+![Hardware Setup](images/hardware_setup.jpg)
+
+### Circuit Connections
+
+![Circuit Connections](images/circuit_connections.jpg)
+
+### LED Output
+
+![LED Output](images/led_on.jpg)
+
+
 ## Author
 
 Emma Mary Jose

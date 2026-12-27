@@ -98,20 +98,12 @@ The project was implemented and tested on physical hardware. All four operating 
 
 ### Complete Setup
 
-![Hardware Setup](./images/hardware_setup.jpg)
+![Hardware Setup](images/hardware_setup.jpeg)
 
 ### Circuit Connections
 
-![Circuit Connections](./images/circuit_connections.jpg)
+![Circuit Connections](images/circuit_connection.jpeg)
 
 ### LED Output
 
-![LED Output](./images/led_on.jpg)
-
-## Author
-
-Emma Mary Jose
-
-B.Tech Electronics and Communication Engineering
-
-National Institute of Technology Calicut
+![LED Output](images/led_on.jpeg)

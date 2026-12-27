@@ -99,7 +99,7 @@ The project was implemented and tested on physical hardware. All four operating 
 
 ### Complete Setup
 
-![Hardware Setup](images/hardware_setup.jpg)
+![Hardware Setup](SOS-Beacon-Mode-Controller/images/hardware_setup.jpg)
 
 ### Circuit Connections
 

@@ -107,3 +107,12 @@ The project was implemented and tested on physical hardware. All four operating 
 ### LED Output
 
 ![LED Output](images/led_on.jpeg)
+
+### Circuit Schematic
+
+![Circuit Schematic](images/schematic.png)
+
+The circuit schematic was created using LTspice for
+hardware documentation. The voltage-controlled switch
+symbol represents the physical momentary push button.
+

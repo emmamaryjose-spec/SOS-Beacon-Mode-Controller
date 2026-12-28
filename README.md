@@ -112,11 +112,11 @@ The project was implemented and tested on physical hardware. All four operating 
 
 ![Circuit Schematic](images/schematic.png)
 
-### Circuit diagram
-
-![Circuit diagram](images/diagram.png)
-
 The circuit schematic was created using LTspice for
 hardware documentation. The voltage-controlled switch
 symbol represents the physical momentary push button.
+
+### Circuit diagram
+
+![Circuit diagram](images/diagram.png)
 
